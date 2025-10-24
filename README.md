@@ -722,7 +722,7 @@ Dit project is gelicenseerd onder de MIT License - zie het [LICENSE](LICENSE) be
 
 ## 🙏 Acknowledgments
 
-- Hanze University of Applied Sciences - Network Security Course
+
 - WebSocket protocol voor real-time communicatie
 - Python asyncio en websockets libraries
 
